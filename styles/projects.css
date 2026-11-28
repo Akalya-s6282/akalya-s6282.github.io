@@ -10,24 +10,9 @@
   box-shadow: var(--box-shadow);
 }
 
-.slider {
-  display: flex;
-  height: 100%;
-  transition: transform 0.55s ease;
-}
-
-.slide {
-  position: relative;
-  min-width: 100%;
-  cursor: pointer;
-}
-
-.slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
+.slider { display: flex; height: 100%; transition: transform 0.55s ease; }
+.slide { position: relative; min-width: 100%; cursor: pointer; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
 .slide h3 {
   position: absolute;
   left: 0;
@@ -41,14 +26,7 @@
   background: linear-gradient(180deg, rgba(4, 10, 20, 0) 0%, rgba(4, 10, 20, 0.86) 95%);
 }
 
-.nav-buttons {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  display: flex;
-  gap: 8px;
-}
-
+.nav-buttons { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 8px; }
 .nav-buttons button {
   width: 36px;
   height: 36px;
@@ -59,10 +37,7 @@
   font-size: 18px;
   cursor: pointer;
 }
-
-.nav-buttons button:hover {
-  background: var(--accent);
-}
+.nav-buttons button:hover { background: var(--accent); }
 
 .modal {
   display: none;
@@ -90,7 +65,7 @@
   border-radius: var(--radius-sm);
 }
 
-.projects{
+.projects {
   margin-top: 32px;
 }
 
@@ -98,6 +73,9 @@
   float: right;
   font-size: 24px;
   cursor: pointer;
+  border: 0;
+  background: transparent;
+  color: var(--text-main);
 }
 
 #modalGithub {
@@ -209,41 +187,21 @@
     border-radius: 24px;
   }
 
-  .slide h3 {
-    padding: 12px 14px;
-    font-size: 0.95rem;
-  }
-
-  .nav-buttons {
-    right: 10px;
-    bottom: 10px;
-  }
-
-  .nav-buttons button {
-    width: 32px;
-    height: 32px;
-    font-size: 16px;
-  }
-
+  .slide h3 { padding: 12px 14px; font-size: 0.95rem; }
+  .nav-buttons { right: 10px; bottom: 10px; }
+  .nav-buttons button { width: 32px; height: 32px; font-size: 16px; }
   .project-grid,
   .fun-project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
 
-  .grid-item {
-    border-radius: 18px;
-  }
-
   .grid-item img {
     height: 104px;
   }
 
-  .grid-item p {
-    padding: 10px 10px 12px;
-    font-size: 0.84rem;
-    line-height: 1.35;
-  }
+  .grid-item { border-radius: 18px; }
+  .grid-item p { padding: 10px 10px 12px; font-size: 0.84rem; line-height: 1.35; }
 }
 
 @media (max-width: 420px) {
@@ -256,10 +214,7 @@
     height: 92px;
   }
 
-  .grid-item p {
-    padding: 9px 9px 11px;
-    font-size: 0.78rem;
-  }
+  .grid-item p { padding: 9px 9px 11px; font-size: 0.78rem; }
 }
 
 

@@ -313,26 +313,6 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.remove("on-landing");
   });
 
-  // --- CONTACT FORM ---
-  document.getElementById("contactForm").addEventListener("submit", e => {
-    e.preventDefault();
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const subject = document.getElementById("subject").value;
-    const message = document.getElementById("message").value;
-
-    const body =
-      "Dear Akalya,%0D%0A%0D%0A" +
-      encodeURIComponent(message) +
-      "%0D%0A%0D%0ARegards,%0D%0A" +
-      encodeURIComponent(name) +
-      "%0D%0A" +
-      encodeURIComponent(email);
-
-    const mailtoLink = `mailto:akalya6282@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-    window.location.href = mailtoLink;
-  });
-
   // --- THEME TOGGLE (Sun/Moon) ---
   if (localStorage.getItem("dark-mode") === "true") {
     document.body.classList.add("dark-mode");

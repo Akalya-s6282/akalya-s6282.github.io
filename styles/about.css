@@ -1,20 +1,18 @@
 #about {
-  padding: 42px 10px;
+  padding: 32px;
   text-align: left;
   display: block;
-  margin-bottom: 60px;
+  margin-bottom: 24px;
 }
 
 .about-title {
-  margin: 8px 0px 0px 18px;
+  margin: 8px 0 0 18px;
   color: var(--text-main);
 }
 
 #about .about-summary {
-  /* background: var(--bg-card); */
-  /* border: 1px solid rgba(255, 255, 255, 0.08); */
-  border-radius: 32px;
-  padding: 12px 28px;
+  border-radius: var(--radius-md);
+  padding: 12px 20px;
   margin-bottom: 32px;
 }
 
@@ -53,10 +51,10 @@
 }
 
 .about-block {
-  padding: 12px 28px;
+  padding: 20px;
   border: 1px solid var(--border-soft);
-  border-radius: 28px;
-  box-shadow: var(--box-shadow-soft);
+  border-radius: var(--radius-md);
+  box-shadow: none;
 }
 
 .info-grid {
@@ -66,10 +64,10 @@
 }
 
 .info-card {
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--bg-card);
   border: 1px solid var(--border-soft);
-  border-radius: 26px;
-  padding: 26px;
+  border-radius: var(--radius-md);
+  padding: 22px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -127,7 +125,7 @@
   }
 
   .about-block {
-    padding: 9px;
+    padding: 14px;
   }
 
   .info-card {

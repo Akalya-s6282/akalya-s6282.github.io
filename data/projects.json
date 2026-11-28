@@ -13,10 +13,10 @@
       "link": "https://github.com/Akalya-s6282/Blink_Board"
     },
     {
-      "title": "Obstacle Avoiding Robot",
-      "description": "An autonomous robot that detects and avoids obstacles using Arduino Uno and ultrasonic sensors.",
-      "image": "Robot.png",
-      "link": "https://github.com/Akalya-s6282/Obstacle-Avoiding-Robot"
+      "title": "Motion mimicking robot",
+      "description": "A remote operation system that uses OpenCV and MediaPipe to track a person’s body position and movement. It converts their motion into control commands for a robot, allowing an operator to guide it through hazardous environments from a safer distance.",
+      "image": "Motion mimicking robot.jpeg",
+      "link": "https://github.com/Akalya-s6282/Minor"
     },
     {
       "title": "Calorie Meter",

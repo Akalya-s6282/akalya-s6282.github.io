@@ -7,7 +7,7 @@
 
 .fancy_name {
   margin-top: 0;
-  font-family: "Montserrat", sans-serif;
+  font-family: inherit;
   font-size: clamp(3.3rem, 7vw, 5.4rem);
   line-height: 0.98;
   letter-spacing: 0.6px;

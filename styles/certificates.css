@@ -2,9 +2,34 @@
   padding: 42px 24px;
 }
 
+.certificates-grid {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.certificate-group + .certificate-group {
+  margin-top: 30px;
+}
+
+.certificate-group-title {
+  margin-bottom: 14px;
+  color: var(--text-main);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.05rem;
+}
+
+.certificate-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  align-items: stretch;
+  gap: 18px;
+}
+
 .certificate-card {
-  width: min(920px, 100%);
-  margin: 14px auto;
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
   padding: 18px 20px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-soft);
@@ -90,8 +115,19 @@
 }
 
 @media (max-width: 768px) {
+  .certificate-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
   .certificate-card {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .certificate-cards-grid {
+    gap: 8px;
   }
 }

@@ -4,56 +4,67 @@
     {
         "title":  "2nd Place — AARAMBH Startup Conclave 2026",
         "issuer":  "Dhruv 360",
+        "category": "Awards & Recognition",
         "fileId":  "1KpIwdwqkIE4Cxdt6bEPPyi0klZV2__jD"
     },
     {
         "title":  "Ignite Finalist",
         "issuer":  "Darsana Ignite",
+        "category": "Awards & Recognition",
         "fileId":  "198l2rrRaGb2yNJ5gLM-IoamX8L8W5jgm"
     },
     {
         "title":  "Internship Zendalona",
         "issuer":  "Zendalona",
+        "category": "Internships",
         "fileId":  "1o9qeLhuSNuEGiRsTuLqoSVkLEMK31ioC"
     },
     {
         "title":  "Computer Vision",
         "issuer":  "NPTEL",
+        "category": "Technical Certifications",
         "fileId":  "1ztH5CD8-sUqbST0nYwJBuEHg9JwkeU-G"
     },
     {
         "title":  "Data Analysis with Python",
         "issuer":  "IBM SkillBuild",
+        "category": "Technical Certifications",
         "fileId":  "1UBXPzoI14kT2gBTL58QmzS80NPgvMFIS"
     },
     {
         "title":  "Python Certification",
         "issuer":  "IBM SkillBuild",
+        "category": "Technical Certifications",
         "fileId":  "1s3GCwqDeVQ3Wvx6pU3Hpu-yrEW4xwqgp"
     },
     {
         "title":  "College Level Add-on Course: MATLAB",
         "issuer":  "Albertian Institute of Science And Technology",
+        "category": "Courses & Participation",
         "fileId":  "1FsQ__JnEg7NMrGZK3paewXQl1TcAPuIY"
     },
     {
         "title":  "College Level Add-on Course: PCB",
         "issuer":  "Albertian Institute of Science And Technology",
+        "category": "Courses & Participation",
         "fileId":  "1JQ17O8yKliEXO0AyBA6_AX6_9aTQYq-0"
     },
     {
         "title":  "Participation in IEEE Extreme",
         "issuer":  "IEEE",
+        "category": "Courses & Participation",
         "fileId":  "1MvQ6xuExLWN-93rY1Pv0tEx4jCrlUit8"
     },
     {
         "title":  "AI and ML Internship",
         "issuer":  "Retechnox Technologies",
+        "category": "Internships",
         "fileId":  "1KADtrHLeU22stDiKfLIVgaW2DTGGJ5ep"
     },
     {
         "title":  "IoT Internship",
         "issuer":  "Sinro Robotics",
+        "category": "Internships",
         "fileId":  "1HMQHxcLs08iObfNFYnwgMkGSbcOabSD4"
     }
   ]

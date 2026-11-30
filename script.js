@@ -176,9 +176,21 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!res.ok) throw new Error(`Failed to load ${CERT_DATA_URL}: ${res.status}`);
       const data = await res.json();
 
-      certGrid.innerHTML = (data.certificates || [])
-        .map(
-          cert => `
+      const certificates = data.certificates || [];
+      const categoryOrder = ["Awards & Recognition", "Internships", "Technical Certifications", "Courses & Participation"];
+      const categories = certificates.reduce((groups, cert) => {
+        const category = cert.category || "Courses & Participation";
+        (groups[category] ||= []).push(cert);
+        return groups;
+      }, {});
+
+      certGrid.innerHTML = categoryOrder
+        .filter(category => categories[category]?.length)
+        .map(category => `
+          <section class="certificate-group" aria-labelledby="cert-${categoryOrder.indexOf(category)}">
+            <h3 class="certificate-group-title" id="cert-${categoryOrder.indexOf(category)}">${escapeHtml(category)}</h3>
+            <div class="certificate-cards-grid">
+              ${categories[category].map(cert => `
         <div class="certificate-card" data-title="${escapeHtml(cert.title)}" data-issuer="${escapeHtml(
             cert.issuer
           )}" data-file-id="${escapeHtml(cert.fileId)}">
@@ -188,7 +200,9 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
           <a href="#" class="view-btn">></a>
         </div>`
-        )
+              ).join("")}
+            </div>
+          </section>`)
         .join("");
 
       document.querySelectorAll(".certificate-card").forEach(card => {

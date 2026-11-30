@@ -12,6 +12,9 @@
     <link rel="stylesheet" href="styles/projects.css" />
     <link rel="stylesheet" href="styles/certificates.css" />
     <link rel="stylesheet" href="styles/contact.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <!-- Font Awesome -->
     <link
       rel="stylesheet"
@@ -25,10 +28,7 @@
 
   </head>
 
-  <body>
-    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-      <span id="themeIcon"><i class="fa-solid fa-moon"></i></span>
-    </button>
+  <body class="dark-mode">
     <div class="container">
       <main class="main-content">
         <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
@@ -54,6 +54,10 @@
           <a href="#projects"><i class="fa-solid fa-briefcase"></i><span>Projects</span></a>
           <a href="#certificates"><i class="fa-solid fa-award"></i><span>Certificates</span></a>
           <a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+            <span id="themeIcon"><i class="fa-solid fa-sun"></i></span>
+            <span class="theme-label">Light mode</span>
+          </button>
           <div class="mobile-nav-footer">
             <a href="#contact"><i class="fa-solid fa-paper-plane"></i><span>Contact Me</span></a>
           </div>
@@ -61,18 +65,28 @@
 
         <!-- Landing Section -->
        <section id="landing" class="section active">
-  <div class="hero-container">
-    <div class="hero-text">
-      <h1 class="fancy_name">Akalya S</h1>
-      <p class="home-desc">Embedded Software & IoT Systems Engineer | Cloud-Managed IoT Systems | Assistive Technology</p>
-      <p class="home-contact">Ernakulam, India | akalya6282@gmail.com | <a href="https://github.com/akalya-s6282" target="_blank">github.com/akalya-s6282</a></p>
-    </div>
-
-    <div class="hero-photo">
-      <img src="Akalya.jpg" alt="Akalya" class="main-photo" />
-    </div>
-  </div>
-</section>
+          <div class="hero-container">
+            <div class="hero-text">
+              <p class="hero-eyebrow">IT'S ME</p>
+              <h1 class="fancy_name">Akalya S</h1>
+              <p class="hero-role">Embedded Software and IoT Systems Engineer</p>
+              <p class="home-desc">I work on cloud-managed IoT systems and assistive technology, connecting embedded devices with useful, accessible software.</p>
+              <div class="hero-socials" aria-label="Social links">
+                <a href="https://github.com/akalya-s6282" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/akalya-s-236723296" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:akalya6282@gmail.com" aria-label="Email Akalya"><i class="fa-regular fa-envelope"></i></a>
+              </div>
+            </div>
+            <div class="hero-photo">
+              <img src="Akalya_cutout_half.png" alt="" class="main-photo" />
+              <div class="portrait-caption"><span class="caption-dot"></span> Ernakulam, India</div>
+              <div class="hero-actions">
+                <a class="hero-button secondary" href="#projects">Projects <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="hero-button secondary" href="#contact">Contact</a>
+              </div>
+            </div>
+          </div>
+        </section>
 
 
         <!-- About Section -->
@@ -88,159 +102,64 @@
 
           <div class="about-right">
             <div class="about-block experience-block">
-              <h2 class="about-title">EXPERIENCE</h2>
-              <div class="info-grid">
-                <article class="info-card">
-                  <h3>Software Intern — Zendalona</h3>
-                  <ul>
-                    <li>Built an Android accessibility prototype using signal processing for eye-blink detection.</li>
-                    <li>Led validation and presentation, securing a Top 20/600 Finalist spot in Ignite Kerala.</li>
-                    <li>Integrated multi-modal voice-command support with OpenCV.</li>
-                  </ul>
-                  <div class="tag-row">
-                    <span>Android SDK</span>
-                    <span>OpenCV</span>
-                    <span>Signal Processing</span>
-                    <span>Kotlin</span>
-                    <span>Ignite Kerala Top 20</span>
+              <h2 class="overview-heading">Experience</h2>
+              <div class="experience-timeline">
+                <article class="timeline-entry">
+                  <span class="timeline-marker" aria-hidden="true"></span>
+                  <div class="timeline-content">
+                    <div class="timeline-meta"><span>Jan 2025 — Present</span><span class="timeline-current">Current</span></div>
+                    <h3>Operation Lead <span>· BuilderClan</span></h3>
+                    <p>Built a Python and Discord API onboarding system that reduced manual workload by 65%, supporting a community of 200+ members.</p>
+                    <div class="tag-row"><span>Python</span><span>Discord API</span><span>Automation</span><span>Workflow Optimization</span></div>
                   </div>
                 </article>
-                <article class="info-card">
-                  <h3>Operation Lead — BuilderClan</h3>
-                  <ul>
-                    <li>Architected a Python & Discord API system to automate member onboarding.</li>
-                    <li>Slashed administrative overhead and reduced manual workload by 65%.</li>
-                    <li>Enhanced community engagement for 200+ members.</li>
-                  </ul>
-                  <div class="tag-row">
-                    <span>Python</span>
-                    <span>Discord API</span>
-                    <span>Automation</span>
-                    <span>Workflow Optimization</span>
-                  </div>
-                </article>
-              </div>
-            </div>
-
-            <div class="about-block projects-block">
-              <h2 class="about-title">CORE PROJECTS</h2>
-              <div class="info-grid">
-                <article class="info-card">
-                  <h3>CRDS: Ceiling Rail Delivery System</h3>
-                  <ul>
-                    <li>Engineered a cloud-integrated control hub using Supabase to remotely coordinate ESP32 Rover units.</li>
-                    <li>Implemented real-time PostgreSQL updates and a web configuration interface.</li>
-                    <li>Optimized low-latency fleet management for assisted delivery.</li>
-                  </ul>
-                  <div class="tag-row">
-                    <span>ESP32</span>
-                    <span>Supabase</span>
-                    <span>PostgreSQL</span>
-                    <span>Hardware IoT</span>
-                    <span>Fleet Management</span>
-                  </div>
-                </article>
-                <article class="info-card">
-                  <h3>Voice Assistive</h3>
-                  <ul>
-                    <li>Developed a modular Android accessibility system leveraging MediaProjection and OpenCV.</li>
-                    <li>Implemented eye-blink detection for real-time keyboard input.</li>
-                    <li>Delivered a seamless, multi-modal voice-enabled experience.</li>
-                  </ul>
-                  <div class="tag-row">
-                    <span>Android SDK</span>
-                    <span>OpenCV</span>
-                    <span>MediaProjection</span>
-                    <span>Accessibility</span>
-                    <span>UX Design</span>
+                <article class="timeline-entry">
+                  <span class="timeline-marker" aria-hidden="true"></span>
+                  <div class="timeline-content">
+                    <div class="timeline-meta"><span>Sep 2025 — Mar 2026</span></div>
+                    <h3>Software Intern <span>· Zendalona</span></h3>
+                    <p>Developed an Android accessibility prototype with eye-blink detection and voice-command support, and presented the work as a Top 20/600 Ignite Kerala finalist.</p>
+                    <div class="tag-row"><span>Android SDK</span><span>OpenCV</span><span>Signal Processing</span><span>Kotlin</span></div>
                   </div>
                 </article>
               </div>
             </div>
           </div>
-
           <div class="about-footer">LANGUAGES: Tamil (Native) · Malayalam (Proficient) · English (Proficient)</div>
         </section>
 
         <!-- Skills Section -->
        <!-- Skills Section -->
 <section id="skills" class="section">
-  <h2 class="section-title">Technical Skills</h2>
+  <div class="overview-grid">
+    <div class="overview-column projects-overview">
+      <h2 class="overview-heading">Core Projects</h2>
+      <div class="overview-project-list">
+        <article class="overview-project">
+          <span class="overview-icon"><i class="fa-solid fa-truck-fast"></i></span>
+          <div><h3>Ceiling Rail Delivery System</h3><p>Cloud-managed ESP32 rovers deliver items along a ceiling track, with live position updates and web-based control.</p></div>
+        </article>
+        <article class="overview-project">
+          <span class="overview-icon"><i class="fa-solid fa-eye"></i></span>
+          <div><h3>Blink Board</h3><p>An assistive communication app that uses eye-blink detection to select keys on an automatically highlighted keyboard.</p></div>
+        </article>
+        <article class="overview-project">
+          <span class="overview-icon"><i class="fa-solid fa-robot"></i></span>
+          <div><h3>Motion Mimicking Robot</h3><p>A remote operation system that translates body movement into robot controls using OpenCV and MediaPipe.</p></div>
+        </article>
+      </div>
+      <a class="overview-more" href="#projects">Browse all projects <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-  <div class="skill-container">
-
-<div class="skill-card">
-  <h3>Hardware</h3>
-  <div class="icon-row">
-    <div class="icon-wrapper">
-      <i class="fa-solid fa-microchip"></i>
-      <span class="icon-label">ESP32</span>
+    <div class="overview-column tools-overview">
+      <h2 class="overview-heading">Tools &amp; Technologies</h2>
+      <div class="tools-panel">
+        <div class="tool-subdivision"><h3>Hardware</h3><div class="tool-tags"><span>ESP32</span><span>Arduino</span></div></div>
+        <div class="tool-subdivision"><h3>Software &amp; Vision</h3><div class="tool-tags"><span>Python</span><span>C</span><span>OpenCV</span><span>MediaPipe</span><span>Kotlin</span></div></div>
+        <div class="tool-subdivision"><h3>Cloud &amp; Systems</h3><div class="tool-tags"><span>Supabase</span><span>PostgreSQL</span><span>Cloud-to-Edge</span><span>Master-Rover</span></div></div>
+        <div class="tool-subdivision"><h3>Development Tools</h3><div class="tool-tags"><span>GitHub</span><span>Arduino IDE</span><span>VS Code</span></div></div>
+      </div>
     </div>
-    <div class="icon-wrapper">
-      <i class="devicon-arduino-plain"></i>
-      <span class="icon-label">Arduino</span>
-    </div>
-  </div>
-</div>
-
-<div class="skill-card">
-  <h3>Systems & Protocols</h3>
-  <div class="icon-row">
-    <div class="icon-wrapper">
-      <i class="fa-solid fa-cloud"></i>
-      <span class="icon-label">Cloud-to-Edge</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="fa-solid fa-network-wired"></i>
-      <span class="icon-label">Master-Rover</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="fa-brands fa-discord"></i>
-      <span class="icon-label">Discord API</span>
-    </div>
-  </div>
-</div>
-
-<div class="skill-card">
-  <h3>Software</h3>
-  <div class="icon-row">
-    <div class="icon-wrapper">
-      <i class="devicon-python-plain"></i>
-      <span class="icon-label">Python</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="devicon-c-plain"></i>
-      <span class="icon-label">C Program</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="fa-solid fa-eye"></i>
-      <span class="icon-label">OpenCV</span>
-    </div>
-  </div>
-</div>
-
-<div class="skill-card">
-  <h3>Tools</h3>
-  <div class="icon-row">
-    <div class="icon-wrapper">
-      <i class="fa-brands fa-github"></i>
-      <span class="icon-label">GitHub</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="devicon-arduino-plain"></i>
-      <span class="icon-label">Arduino IDE</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="devicon-vscode-plain"></i>
-      <span class="icon-label">VSCode</span>
-    </div>
-    <div class="icon-wrapper">
-      <i class="fa-solid fa-database"></i>
-      <span class="icon-label">Supabase </span>
-    </div>
-  </div>
-</div>
-
   </div>
 </section>
 
@@ -283,17 +202,18 @@
 
         <!-- Certificates Section -->
         <section id="certificates" class ="section">
-          <h2 class="section-title">Certifications & Education</h2>
+          <h2 class="section-title">Certificates</h2>
 
           <!-- Inline Modal -->
           <div id="certificatePreview" class="certificate-preview">
             <div class="certificate-preview-content">
               <button type="button" id="closeCertificatePreview" class="close-btn" aria-label="Close certificate preview"><i class="fa-solid fa-xmark"></i></button>
-              <h id="previewCertTitle"></h3>
+              <h3 id="previewCertTitle"></h3>
               <p id="previewCertIssuer"></p>
               <iframe
                 id="previewCertIframe"
                 src=""
+                title="Certificate preview"
                 width="100%"
                 height="500px"
               ></iframe>

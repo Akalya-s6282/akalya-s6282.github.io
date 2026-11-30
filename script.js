@@ -53,7 +53,9 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="slide" data-title="${escapeHtml(p.title)}" data-description="${escapeHtml(
             p.description
           )}" data-github="${escapeHtml(p.link)}">
-          <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+          <div class="project-image-frame" style="--project-image: url('${escapeHtml(p.image)}')">
+            <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+          </div>
           <h3>${escapeHtml(p.title)}</h3>
         </div>`
         )
@@ -66,8 +68,10 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="grid-item" data-title="${escapeHtml(p.title)}" data-description="${escapeHtml(
             p.description
           )}" data-link="${escapeHtml(p.link)}">
-          <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
-          <p>${escapeHtml(p.title)}</p>
+          <div class="project-image-frame" style="--project-image: url('${escapeHtml(p.image)}')">
+            <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+          </div>
+          <p><span>${escapeHtml(p.title)}</span><i class="project-card-eye fa-regular fa-eye" aria-hidden="true"></i></p>
         </div>`
         )
         .join("");
@@ -80,8 +84,10 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="grid-item fun-item" data-title="${escapeHtml(p.title)}" data-description="${escapeHtml(
                 p.description
               )}" data-link="${escapeHtml(p.link)}">
-          <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
-          <p>${escapeHtml(p.title)}</p>
+          <div class="project-image-frame" style="--project-image: url('${escapeHtml(p.image)}')">
+            <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" />
+          </div>
+          <p><span>${escapeHtml(p.title)}</span><i class="project-card-eye fa-regular fa-eye" aria-hidden="true"></i></p>
         </div>`
             )
             .join("")
@@ -191,10 +197,11 @@ document.addEventListener("DOMContentLoaded", () => {
           const fileId = card.dataset.fileId;
           certTitle.textContent = card.dataset.title;
           certIssuer.textContent = card.dataset.issuer;
+          certIframe.title = `Certificate preview: ${card.dataset.title}`;
           certIframe.src = `https://drive.google.com/file/d/${fileId}/preview`;
           certLink.href = `https://drive.google.com/file/d/${fileId}/view?usp=sharing`;
           certModal.style.display = "block";
-          certModal.scrollIntoView({ behavior: "smooth", block: "start" });
+          certTitle.scrollIntoView({ behavior: "smooth", block: "start" });
         });
       });
     } catch (err) {
@@ -209,10 +216,15 @@ document.addEventListener("DOMContentLoaded", () => {
   // Theme Toggle
   const themeToggle = document.getElementById("themeToggle");
   const themeIcon = document.getElementById("themeIcon");
+  const themeLabel = themeToggle.querySelector(".theme-label");
   const setThemeIcon = isDark => {
     themeIcon.innerHTML = isDark
       ? '<i class="fa-solid fa-sun"></i>'
       : '<i class="fa-solid fa-moon"></i>';
+    const label = isDark ? "Light mode" : "Dark mode";
+    themeLabel.textContent = label;
+    themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
+    themeToggle.title = `Switch to ${isDark ? "light" : "dark"} theme`;
   };
 
   // --- Hamburger Menu ---
@@ -314,9 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // --- THEME TOGGLE (Sun/Moon) ---
-  if (localStorage.getItem("dark-mode") === "true") {
-    document.body.classList.add("dark-mode");
-  }
+  document.body.classList.toggle("dark-mode", localStorage.getItem("dark-mode") !== "false");
   setThemeIcon(document.body.classList.contains("dark-mode"));
 
   themeToggle.addEventListener("click", () => {

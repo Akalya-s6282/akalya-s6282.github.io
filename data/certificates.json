@@ -1,29 +1,60 @@
 {
-  "certificates": [
+"certificates": 
+  [
     {
-      "title": "Python Certification",
-      "issuer": "IBM SkillBuild",
-      "fileId": "1s3GCwqDeVQ3Wvx6pU3Hpu-yrEW4xwqgp"
+        "title":  "2nd Place — AARAMBH Startup Conclave 2026",
+        "issuer":  "Dhruv 360",
+        "fileId":  "1KpIwdwqkIE4Cxdt6bEPPyi0klZV2__jD"
     },
     {
-      "title": "College Level Add-on Course: PCB",
-      "issuer": "Albertian Institute of Science And Technology",
-      "fileId": "1JQ17O8yKliEXO0AyBA6_AX6_9aTQYq-0"
+        "title":  "Ignite Finalist",
+        "issuer":  "Darsana Ignite",
+        "fileId":  "198l2rrRaGb2yNJ5gLM-IoamX8L8W5jgm"
     },
     {
-      "title": "College Level Add-on Course: MATLAB",
-      "issuer": "Albertian Institute of Science And Technology",
-      "fileId": "1FsQ__JnEg7NMrGZK3paewXQl1TcAPuIY"
+        "title":  "Internship Zendalona",
+        "issuer":  "Zendalona",
+        "fileId":  "1o9qeLhuSNuEGiRsTuLqoSVkLEMK31ioC"
     },
     {
-      "title": "AI and ML Internship",
-      "issuer": "Retechnox Technologies",
-      "fileId": "1KADtrHLeU22stDiKfLIVgaW2DTGGJ5ep"
+        "title":  "Computer Vision",
+        "issuer":  "NPTEL",
+        "fileId":  "1ztH5CD8-sUqbST0nYwJBuEHg9JwkeU-G"
     },
     {
-      "title": "IoT Internship",
-      "issuer": "Sinro Robotics",
-      "fileId": "1HMQHxcLs08iObfNFYnwgMkGSbcOabSD4"
+        "title":  "Data Analysis with Python",
+        "issuer":  "IBM SkillBuild",
+        "fileId":  "1UBXPzoI14kT2gBTL58QmzS80NPgvMFIS"
+    },
+    {
+        "title":  "Python Certification",
+        "issuer":  "IBM SkillBuild",
+        "fileId":  "1s3GCwqDeVQ3Wvx6pU3Hpu-yrEW4xwqgp"
+    },
+    {
+        "title":  "College Level Add-on Course: MATLAB",
+        "issuer":  "Albertian Institute of Science And Technology",
+        "fileId":  "1FsQ__JnEg7NMrGZK3paewXQl1TcAPuIY"
+    },
+    {
+        "title":  "College Level Add-on Course: PCB",
+        "issuer":  "Albertian Institute of Science And Technology",
+        "fileId":  "1JQ17O8yKliEXO0AyBA6_AX6_9aTQYq-0"
+    },
+    {
+        "title":  "Participation in IEEE Extreme",
+        "issuer":  "IEEE",
+        "fileId":  "1MvQ6xuExLWN-93rY1Pv0tEx4jCrlUit8"
+    },
+    {
+        "title":  "AI and ML Internship",
+        "issuer":  "Retechnox Technologies",
+        "fileId":  "1KADtrHLeU22stDiKfLIVgaW2DTGGJ5ep"
+    },
+    {
+        "title":  "IoT Internship",
+        "issuer":  "Sinro Robotics",
+        "fileId":  "1HMQHxcLs08iObfNFYnwgMkGSbcOabSD4"
     }
   ]
 }

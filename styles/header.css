@@ -7,7 +7,8 @@
   border-bottom: 1px solid var(--border-soft);
   box-shadow: var(--box-shadow);
   justify-content: center;
-  gap: 24px;
+  gap: 12px;
+  align-items: center;
 }
 
 /* --- DESKTOP ONLY: Full-Width Top Bar Behavior --- */
@@ -19,18 +20,15 @@
     width: 100%;
     border-radius: 0; /* Keeps it a solid, uniform bar across the top */
     
-    /* Start completely hidden above the viewport */
-    transform: translateY(-100%); 
-    opacity: 0;
-    pointer-events: none;
-    transition: transform 0.25s ease-in-out, opacity 0.25s ease-in-out;
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+    transition: background 0.25s ease, color 0.25s ease;
   }
 
   /* Snaps perfectly to the top of the screen when scrolling past landing */
   .top-nav.sticky-active {
     transform: translateY(0);
-    opacity: 1;
-    pointer-events: auto;
   }
 }
 
@@ -56,6 +54,8 @@
 .top-nav a:focus-visible {
   color: var(--accent);
 }
+
+.top-nav .theme-toggle { margin-left: 12px; }
 
 .hamburger {
   display: none;
@@ -138,6 +138,15 @@ body.nav-open {
     padding: 14px 16px;
   }
 
+  .top-nav .theme-toggle {
+    width: 100%;
+    justify-content: flex-start;
+    min-height: 52px;
+    margin: 0;
+    padding: 0 16px;
+    border-radius: 18px;
+  }
+
   .top-nav a {
     color: var(--text-main);
     font-size: 1.02rem;
@@ -166,6 +175,8 @@ body.nav-open {
   .top-nav a span {
     flex: 1;
   }
+
+  .theme-label { flex: 1; text-align: left; }
 
   .mobile-nav-head {
     display: flex;
